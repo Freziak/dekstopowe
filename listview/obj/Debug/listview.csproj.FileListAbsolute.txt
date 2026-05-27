@@ -1,0 +1,17 @@
+C:\Users\GM48\Documents\Morawski\listview\bin\Debug\listview.exe.config
+C:\Users\GM48\Documents\Morawski\listview\bin\Debug\listview.exe
+C:\Users\GM48\Documents\Morawski\listview\bin\Debug\listview.pdb
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.csproj.AssemblyReference.cache
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\MainWindow.g.cs
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\App.g.cs
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview_MarkupCompile.cache
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview_MarkupCompile.lref
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\MainWindow.baml
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.g.resources
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.Properties.Resources.resources
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.csproj.GenerateResource.cache
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.csproj.CoreCompileInputs.cache
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.exe
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\listview.pdb
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\Window1.g.cs
+C:\Users\GM48\Documents\Morawski\listview\obj\Debug\Window1.baml
